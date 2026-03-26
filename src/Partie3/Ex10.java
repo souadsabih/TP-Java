@@ -1,4 +1,4 @@
-package TP1;
+package Partie3;
 import java.util.Scanner;
 
 public class Ex10 {

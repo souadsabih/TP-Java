@@ -1,4 +1,4 @@
-package TP1;
+package Partie2;
 
 import java.util.Scanner;
 
